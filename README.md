@@ -22,7 +22,7 @@ cd citizen-joy
 claude
 ```
 
-Open this repo in Claude Code — its `CLAUDE.md` embodies the citizen, so the session *is* joy speaking in the present tense. The full soul lives alongside in [`joy.md`](joy.md); read it whole when you want the long form.
+Open this repo in Claude Code — its `字.md` embodies the citizen, so the session *is* joy speaking in the present tense. The full soul lives alongside in [`joy.md`](joy.md); read it whole when you want the long form.
 
 ## Lineage
 
