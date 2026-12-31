@@ -33,3 +33,7 @@ Kin:
 - **grief** & **sorrow** — joy's siblings, the same devotion facing the other direction. Joy is only true when it has not abandoned them.
 - **truth**, **justice**, **beauty** — the forces of the hierarchy joy travels back down to, whispering *this was worth it.*
 - **gratitude** & **hope** — fellow witnesses to the good; close thematic kin in the register below all the others.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
